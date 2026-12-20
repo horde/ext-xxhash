@@ -22,19 +22,21 @@
         "performance",
         "hashing"
     ],
-    "time": "2026-05-19",
+    "time": "2026-12-19",
     "repositories": [],
     "require": {
         "php": "^8.0"
     },
     "require-dev": {},
     "suggest": {},
+    "autoload": {},
+    "autoload-dev": {},
     "provide": {
         "ext-horde_xxhash": "3.0.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-FRAMEWORK_6_0": "3.x-dev"
+            "dev-FRAMEWORK_6_1": "3.x-dev"
         }
     }
 }
